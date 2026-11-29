@@ -46,18 +46,11 @@
 
             try {
                 const formData = new FormData(form);
-                const payload = {};
-                formData.forEach((value, key) => {
-                    if (key !== 'botcheck') payload[key] = value;
-                });
+                formData.delete('botcheck');
 
                 const response = await fetch('https://api.web3forms.com/submit', {
                     method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                        'Accept': 'application/json'
-                    },
-                    body: JSON.stringify(payload),
+                    body: formData,
                     cache: 'no-store',
                     signal: controller.signal
                 });
