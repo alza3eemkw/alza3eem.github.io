@@ -1423,6 +1423,118 @@
             }
         }
 
+
+
+/* =========================================================
+   ALZAEEM EDITORIAL REDESIGN — visual layer only
+   Preserves the existing navigation, tabs, games and forms.
+========================================================= */
+:root{
+ --primary:#087f55;--primary-dark:#07583f;--card-accent:#22c58b;--card-glow:rgba(34,197,139,.18);
+ --bg-base:#071321;--surface:#0d1d30;--surface-2:#12263c;--surface-3:#172e46;
+ --glass-bg:rgba(12,29,48,.88);--glass-border:rgba(170,205,220,.13);
+ --text-light:#f4f8fb;--text-dim:#9db0c1;--line:rgba(180,205,220,.13);
+ --brand-green:#26c58b;--brand-navy:#071321;--page-width:1180px;
+}
+html{scroll-behavior:smooth;background:var(--bg-base)}
+body{background:radial-gradient(ellipse at 8% 0%,rgba(20,125,91,.18),transparent 34%),radial-gradient(ellipse at 100% 25%,rgba(35,93,133,.16),transparent 35%),var(--bg-base);color:var(--text-light);font-size:15px;line-height:1.7;}
+.iphone-frame{max-width:var(--page-width);min-height:100vh;background:transparent;box-shadow:none;overflow:visible;border:0;}
+.sticky-header{height:82px;padding:0 clamp(18px,4vw,48px);background:rgba(6,18,31,.88);border-bottom:1px solid var(--line);box-shadow:0 10px 35px rgba(0,0,0,.12);}
+.header-logo img{height:46px;}
+.header-actions{gap:12px}
+.header-icon-btn{width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.055);border-color:var(--line);}
+.header-icon-btn:hover{transform:translateY(-2px);}
+.theme-toggle{position:relative;}
+.theme-toggle svg{width:19px;height:19px;fill:currentColor;}
+.theme-icon-sun{display:none}
+.top-nav-scroll{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;background:rgba(9,24,40,.76);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none;}
+.top-nav-scroll::-webkit-scrollbar{display:none}
+.nav-pill{color:#a9bbca;text-decoration:none;font-size:.78rem;font-weight:800;padding:9px 15px;border-radius:11px;border:1px solid transparent;white-space:nowrap;transition:.2s ease}
+.nav-pill:hover,.nav-pill.active{color:#eafff6;background:rgba(34,197,139,.11);border-color:rgba(34,197,139,.2)}
+.app-body{width:100%;max-width:var(--page-width);margin:0 auto;padding:34px clamp(16px,4vw,48px) 120px;overflow:visible;}
+.hero-banner{min-height:245px;padding:clamp(28px,5vw,54px);border-radius:28px;border:1px solid rgba(70,190,150,.24);background:linear-gradient(105deg,rgba(5,20,34,.96),rgba(10,44,55,.88)),radial-gradient(circle at 80% 40%,rgba(39,196,139,.23),transparent 42%);box-shadow:0 24px 60px rgba(0,0,0,.22);display:flex;flex-direction:column;justify-content:center;}
+.hero-banner:after{content:"";position:absolute;width:240px;height:240px;border:1px solid rgba(82,211,163,.14);border-radius:50%;left:-70px;top:-105px;box-shadow:0 0 0 24px rgba(82,211,163,.025),0 0 0 50px rgba(82,211,163,.02);pointer-events:none}
+.hero-badge-tag{display:inline-flex;align-self:flex-start;padding:6px 12px;border:1px solid rgba(64,210,157,.3);border-radius:999px;background:rgba(34,197,139,.1);font-size:.68rem;letter-spacing:1.6px;color:#6de3b5}
+.hero-title{max-width:760px;font-size:clamp(1.7rem,4vw,2.8rem);line-height:1.3;margin:12px 0;background:linear-gradient(90deg,#fff,#b9f3d9);-webkit-background-clip:text;background-clip:text;}
+.hero-desc{max-width:680px;font-size:.95rem;color:#b6c7d5;line-height:1.9}
+.hero-subline{font-size:.8rem;color:#63d8aa;}
+.section-header-row{margin:34px 0 16px;}
+.section-title{font-size:1.22rem;color:var(--text-light);display:flex;align-items:center;gap:11px;}
+.section-title:before{content:"";width:4px;height:23px;border-radius:4px;background:var(--brand-green);display:inline-block;}
+.view-all-btn{border-radius:10px;padding:8px 13px;font-size:.73rem;background:rgba(34,197,139,.09);border-color:rgba(34,197,139,.2);color:#6de3b5}
+.next-match-card{padding:clamp(16px,3vw,25px)!important;border-radius:24px!important;background:linear-gradient(145deg,#10243a,#091726)!important;border:1px solid rgba(74,203,157,.25)!important;box-shadow:0 22px 48px rgba(0,0,0,.22)!important;}
+.azm-fm-head{margin-bottom:17px!important}.azm-fm-league{font-size:.75rem!important;color:#b5c8d6!important}.azm-fm-status{padding:6px 11px!important;color:#78e0b8!important;background:rgba(34,197,139,.09)!important;border-color:rgba(34,197,139,.18)!important}
+.azm-fm-teams{padding:clamp(18px,3vw,28px) 12px!important;border-radius:20px!important;background:linear-gradient(135deg,rgba(255,255,255,.045),rgba(255,255,255,.015))!important;border-color:rgba(255,255,255,.08)!important;grid-template-columns:1fr minmax(100px,150px) 1fr!important;}
+.azm-fm-badge{width:58px!important;height:58px!important;font-size:1.2rem!important;background:rgba(34,197,139,.12)!important;border:1px solid rgba(76,218,167,.32)!important;color:#73e4b9!important;}
+.azm-fm-name{font-size:1rem!important;}
+.azm-fm-center-main{font-size:clamp(1.6rem,4vw,2.2rem)!important;color:#fff!important;letter-spacing:-1px}
+.azm-fm-center-sub{font-size:.7rem!important;color:#9fb4c4!important}
+.azm-fm-meta{gap:10px!important;margin-top:14px!important}
+.azm-fm-meta-item{padding:12px 8px!important;border-radius:14px!important;background:rgba(255,255,255,.035)!important;border-color:rgba(255,255,255,.07)!important}
+.azm-fm-meta-label{font-size:.65rem!important;color:#8fa7b9!important}.azm-fm-meta-value{font-size:.82rem!important;color:#f3f8fb!important}
+.services-grid{gap:14px!important;grid-template-columns:repeat(2,minmax(0,1fr));}
+.service-card,.news-preview-card,.rank-card,.rules-box,.match-details-box{border-radius:18px!important;border:1px solid var(--line)!important;background:linear-gradient(145deg,rgba(18,39,60,.94),rgba(11,27,44,.94))!important;box-shadow:0 12px 30px rgba(0,0,0,.12)!important;}
+.service-card{min-height:150px;padding:22px 16px!important;}
+.service-icon-wrap{width:50px;height:50px;border-radius:15px;background:rgba(34,197,139,.1);border-color:rgba(34,197,139,.22);color:#64dcae}
+.service-card-title{font-size:.96rem!important}.service-card-desc{font-size:.73rem!important;color:#9fb2c2!important}
+.news-preview-card{padding:17px!important}.news-icon-box{border-radius:14px;background:rgba(34,197,139,.1);border-color:rgba(34,197,139,.18)}
+.news-title-text{font-size:.93rem!important}.news-desc-text{color:#a6b7c5!important}
+.rules-box,.match-details-box{padding:20px!important;color:#dce8f0!important;line-height:1.9!important;}
+input,select,textarea{border-radius:12px!important;background:rgba(4,15,27,.65)!important;border:1px solid rgba(164,192,208,.2)!important;color:#f5f9fb!important;min-height:49px;}
+input:focus,select:focus,textarea:focus{border-color:#37c997!important;box-shadow:0 0 0 3px rgba(55,201,151,.12)!important}
+button[type=submit],.xi-action-btn-single{border-radius:13px!important;background:linear-gradient(110deg,#15976b,#08704e)!important;box-shadow:0 10px 24px rgba(8,127,85,.24)!important;}
+.footer{margin-top:40px!important;padding-top:22px!important;color:#8299aa!important;border-color:var(--line)!important}
+.sponsors-row{gap:22px!important}.sponsor-logo-uniform,#halha-logo,#samar-logo{filter:drop-shadow(0 5px 12px rgba(0,0,0,.25))}
+.iphone-dock{background:rgba(7,20,34,.88)!important;border:1px solid rgba(172,205,220,.17)!important;box-shadow:0 16px 42px rgba(0,0,0,.35)!important;}
+.dock-item{font-size:.64rem!important}.dock-item.active{color:#70e0b7!important;background:rgba(34,197,139,.13)!important}
+.side-drawer{background:linear-gradient(180deg,#10243a,#071523)!important;border-color:var(--line)!important;}
+.drawer-item{border-color:var(--line)!important;background:rgba(255,255,255,.035)!important;color:#b2c3d0!important;}
+.drawer-item:hover,.drawer-item.active{background:linear-gradient(120deg,#11845d,#0b6548)!important;color:#fff!important;}
+.content.active{animation:editorialIn .34s cubic-bezier(.2,.7,.2,1)}
+@keyframes editorialIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+/* Light appearance */
+html[data-theme="light"],body[data-theme="light"]{--bg-base:#f2f6f8;--surface:#fff;--surface-2:#f7fafb;--surface-3:#eaf1f4;--text-light:#132638;--text-dim:#657b8b;--line:rgba(22,54,75,.13);color-scheme:light;background:#f2f6f8;}
+html[data-theme="light"] body{background:radial-gradient(ellipse at 5% 0%,rgba(28,174,124,.10),transparent 35%),#f2f6f8;color:#132638;}
+html[data-theme="light"] .sticky-header{background:rgba(255,255,255,.9);border-color:rgba(22,54,75,.1);}
+html[data-theme="light"] .top-nav-scroll{background:rgba(255,255,255,.88);border-color:rgba(22,54,75,.1)}
+html[data-theme="light"] .nav-pill{color:#5b7180}html[data-theme="light"] .nav-pill.active{color:#08734f;background:#e5f7ef;border-color:#c7ebdc}
+html[data-theme="light"] .header-icon-btn{color:#17364a;background:#f0f5f7;border-color:#dce6eb}
+html[data-theme="light"] .hero-banner{background:linear-gradient(115deg,#fff,#eaf8f2)!important;border-color:#cfe9dc;box-shadow:0 18px 45px rgba(25,66,76,.08)}
+html[data-theme="light"] .hero-title{background:linear-gradient(90deg,#102b3e,#087f55);-webkit-background-clip:text;background-clip:text}
+html[data-theme="light"] .hero-desc{color:#536b7b}html[data-theme="light"] .hero-subline{color:#087f55}
+html[data-theme="light"] .section-title{color:#142c3e}
+html[data-theme="light"] .next-match-card{background:linear-gradient(145deg,#fff,#f0f7f5)!important;border-color:#d5e9e0!important;box-shadow:0 18px 42px rgba(28,67,73,.08)!important}
+html[data-theme="light"] .azm-fm-teams{background:#f5f9fa!important;border-color:#e1eaee!important}
+html[data-theme="light"] .azm-fm-name,html[data-theme="light"] .azm-fm-center-main,html[data-theme="light"] .azm-fm-meta-value{color:#173246!important}
+html[data-theme="light"] .azm-fm-league,html[data-theme="light"] .azm-fm-center-sub,html[data-theme="light"] .azm-fm-meta-label{color:#607887!important}
+html[data-theme="light"] .azm-fm-meta-item{background:#fff!important;border-color:#e2ebef!important}
+html[data-theme="light"] .service-card,html[data-theme="light"] .news-preview-card,html[data-theme="light"] .rank-card,html[data-theme="light"] .rules-box,html[data-theme="light"] .match-details-box{background:linear-gradient(145deg,#fff,#f8fbfc)!important;border-color:#e0e9ed!important;color:#294354!important;box-shadow:0 10px 25px rgba(27,62,78,.06)!important}
+html[data-theme="light"] .service-card-title,html[data-theme="light"] .news-title-text,html[data-theme="light"] .rank-card,html[data-theme="light"] .match-details-box{color:#173246!important}
+html[data-theme="light"] .service-card-desc,html[data-theme="light"] .news-desc-text,html[data-theme="light"] .draw-list{color:#667d8b!important}
+html[data-theme="light"] input,html[data-theme="light"] select,html[data-theme="light"] textarea{background:#fff!important;color:#183548!important;border-color:#d8e4e9!important}
+html[data-theme="light"] .side-drawer{background:linear-gradient(180deg,#fff,#f2f7f8)!important;border-color:#dce7eb!important}
+html[data-theme="light"] .drawer-title{color:#173246}html[data-theme="light"] .drawer-item{background:#f5f8f9!important;color:#466071!important;border-color:#e2eaee!important}
+html[data-theme="light"] .iphone-dock{background:rgba(255,255,255,.92)!important;border-color:#dbe6ea!important;box-shadow:0 12px 32px rgba(20,50,65,.14)!important}
+html[data-theme="light"] .dock-item{color:#657b89}html[data-theme="light"] .footer{color:#6a8190!important;border-color:#dce6ea!important}
+html[data-theme="light"] .theme-icon-moon{display:none}html[data-theme="light"] .theme-icon-sun{display:block}
+html[data-theme="dark"] .theme-icon-sun{display:none}html[data-theme="dark"] .theme-icon-moon{display:block}
+@media(min-width:900px){
+ .iphone-frame{max-width:100%;}.sticky-header{padding-inline:max(36px,calc((100% - 1100px)/2));}
+ .top-nav-scroll{padding-inline:max(20px,calc((100% - 1100px)/2));}
+ .app-body{padding-top:42px}.services-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+ #about .hero-banner{margin-bottom:34px}.next-match-card{max-width:100%;}
+ .side-drawer{width:340px;right:-360px}.side-drawer.open{right:0}
+}
+@media(max-width:767px){
+ .top-nav-scroll{justify-content:flex-start;padding:9px 14px}.nav-pill{padding:8px 12px;font-size:.72rem}
+ .app-body{padding-top:20px}.hero-banner{min-height:220px;border-radius:22px;padding:26px 20px}
+ .azm-fm-teams{grid-template-columns:1fr 90px 1fr!important;gap:5px!important;padding:17px 7px!important}
+ .azm-fm-badge{width:48px!important;height:48px!important}.azm-fm-name{font-size:.82rem!important}
+ .azm-fm-meta{gap:6px!important}.azm-fm-meta-item{padding:10px 4px!important}.azm-fm-meta-value{font-size:.72rem!important}
+ .section-header-row{margin-top:27px}.services-grid{gap:10px!important}.service-card{min-height:136px;padding:17px 10px!important}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
 </style>
 </head>
 <body>
@@ -1435,6 +1547,10 @@
                 <img src="https://i.ibb.co/Q3417SNF/972-CDF93-4-F40-4-B7-D-82-A1-FCC9-BB608-B51.png" alt="Alza3eem Logo">
             </a>
             <div class="header-actions">
+                <button class="header-icon-btn theme-toggle" id="themeToggle" type="button" aria-label="تبديل المظهر" title="تبديل المظهر">
+                    <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.7 8.7 0 1 0 20.2 15.4Z"/></svg>
+                    <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0-6 1.2 2.8L12 7l-1.2-2.2L12 2Zm0 20-1.2-2.8L12 17l1.2 2.2L12 22ZM2 12l2.8-1.2L7 12l-2.2 1.2L2 12Zm20 0-2.8 1.2L17 12l2.2-1.2L22 12ZM4.9 4.9l2.8 1 .3 2.4-2.4-.3-1-2.8Zm14.2 14.2-2.8-1-.3-2.4 2.4.3 1 2.8ZM19.1 4.9l-1 2.8-2.4.3.3-2.4 3.1-.7ZM4.9 19.1l1-2.8 2.4-.3-.3 2.4-3.1.7Z"/></svg>
+                </button>
                 <button class="header-icon-btn" id="hamburgerToggle" aria-label="فتح القائمة">
                     <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
                 </button>
@@ -1538,7 +1654,7 @@
                     </button>
                 </div>
 
-                <div class="next-match-card"><div class="azm-fm-head"><span class="azm-fm-league" id="azmHomeTournament">الجولة التاسعة من دوري زين</span><span class="azm-fm-status" id="azmHomeStatus">soon</span></div><div class="azm-fm-teams"><div class="azm-fm-team"><div class="azm-fm-badge">ع</div><div class="azm-fm-name">العربي</div></div><div class="azm-fm-center"><div class="azm-fm-center-main" id="azmHomeScore">5:20pm</div><div class="azm-fm-center-sub" id="azmHomeCountdown">1/12/2026</div></div><div class="azm-fm-team opponent"><div class="azm-fm-badge">ت</div><div class="azm-fm-name" id="azmHomeOpponent">التضامن</div></div></div><div class="azm-fm-meta"><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">التاريخ</div><div class="azm-fm-meta-value" id="azmHomeDate">1/12/2026</div></div><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">الملعب</div><div class="azm-fm-meta-value" id="azmHomeVenue">ملعب التضامن</div></div><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">الوقت</div><div class="azm-fm-meta-value" id="azmHomeTime">5:20pm</div></div></div><div class="azm-fm-tabs"><div class="azm-fm-tab active">نظرة عامة</div></div><div class="azm-fm-livebox" id="azmHomeLiveBox" hidden><div class="azm-fm-live-row"><div class="azm-fm-live-team" id="azmHomeLiveHome">التضامن</div><div><div class="azm-fm-live-score" id="azmHomeLiveScore">- : -</div><div class="azm-fm-live-minute" id="azmHomeLiveMinute">—</div></div><div class="azm-fm-live-team">العربي</div></div><div class="azm-fm-note" id="azmHomeLiveNote">آخر تحديث —</div></div></div>
+                <div class="next-match-card"><div class="azm-fm-head"><span class="azm-fm-league" id="azmHomeTournament">الجولة العاشرة من دوري زين</span><span class="azm-fm-status" id="azmHomeStatus">soon</span></div><div class="azm-fm-teams"><div class="azm-fm-team"><div class="azm-fm-badge">ع</div><div class="azm-fm-name">العربي</div></div><div class="azm-fm-center"><div class="azm-fm-center-main" id="azmHomeScore">7:35pm</div><div class="azm-fm-center-sub" id="azmHomeCountdown">5/12/2026</div></div><div class="azm-fm-team opponent"><div class="azm-fm-badge" >س</div><div class="azm-fm-name" id="azmHomeOpponent">الساحل</div></div></div><div class="azm-fm-meta"><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">التاريخ</div><div class="azm-fm-meta-value" id="azmHomeDate">5/12/2026</div></div><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">الملعب</div><div class="azm-fm-meta-value" id="azmHomeVenue">استاد ثامر</div></div><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">الوقت</div><div class="azm-fm-meta-value" id="azmHomeTime">7:35pm</div></div></div><div class="azm-fm-tabs"><div class="azm-fm-tab active">نظرة عامة</div></div><div class="azm-fm-livebox" id="azmHomeLiveBox" hidden><div class="azm-fm-live-row"><div class="azm-fm-live-team" id="azmHomeLiveHome">الساحل</div><div><div class="azm-fm-live-score" id="azmHomeLiveScore">- : -</div><div class="azm-fm-live-minute" id="azmHomeLiveMinute">—</div></div><div class="azm-fm-live-team">العربي</div></div><div class="azm-fm-note" id="azmHomeLiveNote">آخر تحديث —</div></div></div>
                 <div class="section-header-row">
                     <div class="section-title">خدمات المنصة</div>
                 </div>
@@ -1614,7 +1730,7 @@
             <div id="next-match" class="content">
                 <div class="section-title" style="margin-bottom: 16px;">المباراة القادمة</div>
 
-                <div class="next-match-card"><div class="azm-fm-head"><span class="azm-fm-league" id="matchOpponentDisplay">الجولة التاسعة من دوري زين </span><span class="azm-fm-status" id="azmDetailStatus">soon</span></div><div class="azm-fm-teams"><div class="azm-fm-team"><div class="azm-fm-badge">ع</div><div class="azm-fm-name">العربي</div></div><div class="azm-fm-center"><div class="azm-fm-center-main" id="azmDetailScore">5:20pm</div><div class="azm-fm-center-sub" id="azmDetailCountdown">1/12/2026</div></div><div class="azm-fm-team opponent"><div class="azm-fm-badge">ت</div><div class="azm-fm-name" id="matchTimeDisplay">التضامن </div></div></div><div class="azm-fm-meta"><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">التاريخ</div><div class="azm-fm-meta-value" id="matchDateDisplay">1/12/2026</div></div><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">الملعب</div><div class="azm-fm-meta-value" id="matchStadiumDisplay">ملعب التضامن</div></div><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">الوقت</div><div class="azm-fm-meta-value" id="matchDayDisplay">5:20pm</div></div></div><div class="azm-fm-tabs"><div class="azm-fm-tab active">نظرة عامة</div></div><div class="azm-fm-livebox" id="azmDetailLiveBox" hidden><div class="azm-fm-live-row"><div class="azm-fm-live-team" id="azmLiveHome">العربي</div><div><div class="azm-fm-live-score" id="azmLiveScore">- : -</div><div class="azm-fm-live-minute" id="azmLiveMinute">—</div></div><div class="azm-fm-live-team" id="azmLiveAway">التضامن</div></div><div class="azm-fm-note" id="azmLiveUpdated">آخر تحديث —</div></div></div>
+                <div class="next-match-card"><div class="azm-fm-head"><span class="azm-fm-league" id="matchOpponentDisplay">الجولة العاشرة من دوري زين </span><span class="azm-fm-status" id="azmDetailStatus">soon</span></div><div class="azm-fm-teams"><div class="azm-fm-team"><div class="azm-fm-badge">ع</div><div class="azm-fm-name">العربي</div></div><div class="azm-fm-center"><div class="azm-fm-center-main" id="azmDetailScore">7:35pm</div><div class="azm-fm-center-sub" id="azmDetailCountdown">5/12/2026</div></div><div class="azm-fm-team opponent"><div class="azm-fm-badge" >س</div><div class="azm-fm-name" id="matchTimeDisplay">الساحل </div></div></div><div class="azm-fm-meta"><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">التاريخ</div><div class="azm-fm-meta-value" id="matchDateDisplay">5/12/2026</div></div><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">الملعب</div><div class="azm-fm-meta-value" id="matchStadiumDisplay">استاد ثامر</div></div><div class="azm-fm-meta-item"><div class="azm-fm-meta-label">الوقت</div><div class="azm-fm-meta-value" id="matchDayDisplay">7:35pm</div></div></div><div class="azm-fm-tabs"><div class="azm-fm-tab active">نظرة عامة</div></div><div class="azm-fm-livebox" id="azmDetailLiveBox" hidden><div class="azm-fm-live-row"><div class="azm-fm-live-team" id="azmLiveHome">العربي</div><div><div class="azm-fm-live-score" id="azmLiveScore">- : -</div><div class="azm-fm-live-minute" id="azmLiveMinute">—</div></div><div class="azm-fm-live-team" id="azmLiveAway">الساحل</div></div><div class="azm-fm-note" id="azmLiveUpdated">آخر تحديث —</div></div></div>
                 <div class="rules-box" style="margin-top: 16px;">
                     <h3 style="margin-top: 0; margin-bottom: 10px; font-weight: 800; color: #38bdf8;">معلومات إضافية</h3>
                     <p style="margin: 4px 0;">المباراة منقولة عبر قناة الكويت الرياضية.</p>
@@ -1638,9 +1754,9 @@
                 
                 <div class="match-details-box">
                     <h3 style="margin-top: 0; color: #38bdf8; font-size: 16px; font-weight: 900;">تفاصيل المباراة</h3>
-                    <p style="margin: 4px 0;"><strong>المباراة:</strong> العربي / التضامن</p>
-                    <p style="margin: 4px 0;"><strong>الموعد:</strong> 5:20pm -- 1/12/2026</p>
-                    <p style="margin: 4px 0;"><strong>نوع المباراة:</strong> الجولة التاسعة من دوري زين</p>
+                    <p style="margin: 4px 0;"><strong>المباراة:</strong> العربي / الساحل</p>
+                    <p style="margin: 4px 0;"><strong>الموعد:</strong> 7:35pm -- 5/12/2026</p>
+                    <p style="margin: 4px 0;"><strong>نوع المباراة:</strong> الجولة العاشرة من دوري زين</p>
                     <p style="margin: 4px 0; color: #f87171;"><strong>ملاحظة:</strong> يغلق باب التوقعات قبل صافرة البداية بخمس دقائق</p>
                 </div>
 
@@ -1978,7 +2094,7 @@
         }
 
         const globalData = {
-            match: { opponent: "التضامن", date: "يحدد لاحقًا", time: "يحدد لاحقًا", stadium: "يحدد لاحقًا", type: "الجولة التاسعة من دوري زين" },
+            match: { opponent: "الساحل", date: "5/12/2026", time: "7:35pm", stadium: "استاد ثامر", type: "الجولة العاشرة من دوري زين" },
             leaderboard: [
                 { rank: 1, name: "al3r.bawi", points: 14 },
                 { rank: 2, name: "ALI💚💚💚💚💚", points: 12 },
@@ -2486,13 +2602,13 @@
     const AZM_API = 'https://alzaeem-anysport.vercel.app/api/anysport';
     const FALLBACK_MATCH = {
         match_id: 'as_7bf8b2f511a6438ca2619014b95338ee',
-        date: '2026-10-09',
-        time: '20:05',
+        date: '2026-12-05',
+        time: '19:35',
         league: 'Premier League',
         season: '2026/2027',
-        home: { name: 'Kazma SC', team_id: 'ast_f4f6640b193344d2a0e3dabaa6c7ba34' },
-        away: { name: 'Al Arabi', team_id: 'ast_566fae55a8ae4bef9529b3692fc1bebe' },
-        venue: 'الصداقة والسلام'
+        home: { name: 'Al Arabi', team_id: 'ast_566fae55a8ae4bef9529b3692fc1bebe' },
+        away: { name: 'Al Sahel' },
+        venue: 'استاد ثامر'
     };
 
     const $ = (id) => document.getElementById(id);
@@ -2665,16 +2781,16 @@
     }
 
     function renderMatchDetails() {
-        const home = teamName(currentMatch.home) || 'Kazma SC';
-        const away = teamName(currentMatch.away) || 'Al Arabi';
+        const home = 'Al Arabi';
+        const away = 'Al Sahel';
         const homeDisplay = displayTeamName(home);
         const awayDisplay = displayTeamName(away);
         const arabiIsHome = /al\s*arabi/i.test(home);
-        const opponent = 'التضامن';
-        const tournament = 'الجولة التاسعة من دوري زين';
-        const date = formatDate(currentMatch.date) || 'يحدد لاحقًا';
-        const time = 'يحدد لاحقًا';
-        const venue = 'يحدد لاحقًا';
+        const opponent = 'الساحل';
+        const tournament = 'الجولة العاشرة من دوري زين';
+        const date = '5/12/2026';
+        const time = '7:35pm';
+        const venue = 'استاد ثامر';
         if (els.mainArabi) els.mainArabi.textContent = 'العربي';
         if (els.mainOpponent) els.mainOpponent.textContent = opponent || '—';
         if (els.tournament) els.tournament.textContent = tournament;
@@ -2691,12 +2807,10 @@
     }
 
     function renderPreMatch() {
-        const kick = kickoffDate(currentMatch);
-        if (!kick) return;
-
+        const kick = new Date(2026, 11, 5, 19, 35, 0);
         const remaining = kick.getTime() - Date.now();
-        const dateText = formatDate(currentMatch.date);
-        const timeText = 'يحدد لاحقًا';
+        const dateText = '5/12/2026';
+        const timeText = '7:35pm';
 
         if (remaining > 0) {
             const label = 'قريبًا';
@@ -2742,10 +2856,10 @@
         if (els.homeLiveBox) els.homeLiveBox.hidden = !(live || finished);
         if (els.detailLiveBox) els.detailLiveBox.hidden = !(live || finished);
         if (els.home) els.home.textContent = 'العربي';
-        if (els.away) els.away.textContent = 'التضامن';
+        if (els.away) els.away.textContent = 'الساحل';
         if (els.score) els.score.textContent = score;
         if (els.minute) els.minute.textContent = minute;
-        if (els.homeLiveHome) els.homeLiveHome.textContent = 'التضامن';
+        if (els.homeLiveHome) els.homeLiveHome.textContent = 'الساحل';
         if (els.homeLiveScore) els.homeLiveScore.textContent = score;
         if (els.homeLiveMinute) els.homeLiveMinute.textContent = minute;
         if (els.homeLiveNote) els.homeLiveNote.textContent = 'آخر تحديث: ' + new Date().toLocaleTimeString('ar-KW', { hour: '2-digit', minute: '2-digit' });
@@ -2943,6 +3057,24 @@ SC.resolveVote=function(){
 SC.continueAfterVote=function(){const winner=SC.checkWinner();if(winner){SC.finish(winner);return;}SC.round++;SC.beginTaskRound();};
 SC.finish=function(winner){SC.stopTimer();$('sc-end-title').textContent=winner==='crew'?'فاز طاقم النادي!':'فاز المخربون!';$('sc-end-text').textContent=winner==='crew'?(SC.completedTasks>=SC.totalTasks-SC.skippedTasks?'اكتمل شريط المهام أو تم كشف جميع المخربين.':'تم إخراج جميع المخربين.'):'وصل عدد المخربين إلى عدد أعضاء الطاقم الأحياء أو تجاوزه.';$('sc-final-roles').innerHTML='';SC.players.forEach(p=>{const div=document.createElement('div');div.className='sc-player-result';div.innerHTML='<b>'+SC.escape(p.name)+' — '+SC.escape(ROLE[p.role].name)+'</b><p>'+(p.alive?'بقي في اللعبة':'خرج من اللعبة')+' • مهام مكتملة: '+(p.completed||0)+'</p>'; $('sc-final-roles').appendChild(div);});SC.showView('end');};
 SC.renderNames();
+})();
+</script>
+
+
+<script>
+(function(){
+  const root=document.documentElement;
+  const button=document.getElementById('themeToggle');
+  let saved='dark';
+  try{saved=localStorage.getItem('alzaeem-theme')||'dark';}catch(e){}
+  function apply(theme){
+    const value=theme==='light'?'light':'dark';
+    root.setAttribute('data-theme',value);
+    if(button){button.setAttribute('aria-label',value==='dark'?'التبديل إلى الوضع الفاتح':'التبديل إلى الوضع الداكن');button.setAttribute('title',value==='dark'?'الوضع الداكن — اضغط للتغيير':'الوضع الفاتح — اضغط للتغيير');}
+    try{localStorage.setItem('alzaeem-theme',value);}catch(e){}
+  }
+  apply(saved);
+  if(button)button.addEventListener('click',()=>apply(root.getAttribute('data-theme')==='dark'?'light':'dark'));
 })();
 </script>
 
