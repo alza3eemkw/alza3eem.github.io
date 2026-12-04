@@ -1536,6 +1536,21 @@ html[data-theme="dark"] .theme-icon-sun{display:none}html[data-theme="dark"] .th
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 </style>
+    <!-- OneSignal Web Push -->
+    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+    <script>
+      window.OneSignalDeferred = window.OneSignalDeferred || [];
+      OneSignalDeferred.push(async function(OneSignal) {
+        await OneSignal.init({
+          appId: "f783d218-4b2e-4b86-8b44-a803e7302a1f",
+          safari_web_id: "web.onesignal.auto.009a4322-838f-4341-bf26-c81fd75aa063",
+          notifyButton: {
+            enable: true,
+          },
+        });
+      });
+    </script>
+    <!-- End OneSignal Web Push -->
 </head>
 <body>
 
