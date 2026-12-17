@@ -1763,6 +1763,43 @@ html[data-theme="dark"] .theme-icon-sun{display:none}html[data-theme="dark"] .th
   #azg-root .azg-stat span {font-size:.72rem}
 }
 
+
+/* =========================================================
+   GIVEAWAY — TRUE STEP-BY-STEP APP FLOW + INSTAGRAM CROP
+========================================================= */
+#azg-root .azg-workflow{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:10px;background:rgba(7,17,32,.7);border:1px solid rgba(255,255,255,.08);border-radius:20px}
+#azg-root .azg-progress-track{position:absolute;top:29px;right:8%;left:8%;height:4px;background:rgba(255,255,255,.1);border-radius:8px;overflow:hidden}
+#azg-root .azg-progress-track i{display:block;height:100%;width:0;background:linear-gradient(90deg,#10b981,#6ee7b7);transition:width .3s}
+#azg-root .azg-progress-step{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;color:#8fa3bb;font-size:.92rem;text-align:center}
+#azg-root .azg-progress-step span{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:#15243a;border:2px solid #34465d;color:#cbd5e1;font-weight:1000;font-size:1rem}
+#azg-root .azg-progress-step.active{color:#fff}#azg-root .azg-progress-step.active span,#azg-root .azg-progress-step.done span{background:#087a55;border-color:#34d399;color:white}
+#azg-root .azg-panel{display:none!important;animation:azgPageIn .28s ease}#azg-root .azg-panel.azg-page-active{display:block!important}
+#azg-root .azg-page-actions{display:flex;justify-content:flex-end;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.09)}
+#azg-root .azg-page-actions-split{justify-content:space-between;gap:12px}
+#azg-root .azg-next-page{min-width:min(100%,280px);justify-content:center}
+#azg-root .azg-btn-quiet{background:rgba(255,255,255,.045);color:#d5e0ee}
+#azg-root .azg-avatar-picker{display:flex;align-items:center;gap:18px;padding:18px;border:1px solid rgba(255,255,255,.1);background:rgba(4,13,27,.55);border-radius:18px}
+#azg-root .azg-avatar-live{width:104px;height:104px;flex:0 0 104px;border-radius:50%;overflow:hidden;border:3px solid rgba(255,255,255,.8);background:linear-gradient(145deg,#1c3b4c,#101c32);display:grid;place-items:center;color:#8de8c2;font-size:2.5rem}
+#azg-root .azg-avatar-live img{width:100%;height:100%;object-fit:cover}
+#azg-root .azg-avatar-picker-copy{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0}
+#azg-root .azg-avatar-picker-copy strong{font-size:1.08rem;color:#fff}#azg-root .azg-avatar-picker-copy span{font-size:.9rem;color:#aebed1;line-height:1.7}
+#azg-root .azg-crop-modal{display:none;position:fixed;inset:0;z-index:99999;background:rgba(2,7,16,.88);backdrop-filter:blur(12px);padding:18px;align-items:center;justify-content:center}
+#azg-root .azg-crop-modal.open{display:flex}
+#azg-root .azg-crop-dialog{width:min(100%,520px);max-height:92dvh;overflow:auto;padding:22px;border-radius:26px;background:linear-gradient(160deg,#172942,#0a1425);border:1px solid rgba(255,255,255,.13);box-shadow:0 24px 80px rgba(0,0,0,.55)}
+#azg-root .azg-crop-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:18px}
+#azg-root .azg-crop-head h2{font-size:1.45rem;color:#fff;margin:0 0 6px}#azg-root .azg-crop-head p{font-size:.98rem;color:#b5c5d8;line-height:1.7;margin:0}
+#azg-root #azg-crop-close{width:42px;height:42px;border:0;border-radius:13px;background:rgba(255,255,255,.08);color:#fff;font-size:1.7rem}
+#azg-root .azg-crop-stage{width:min(76vw,320px);height:min(76vw,320px);margin:12px auto 20px;position:relative;border-radius:50%;overflow:hidden;background:#050b14;touch-action:none;box-shadow:0 0 0 2px rgba(255,255,255,.8),0 0 0 10px rgba(16,185,129,.12)}
+#azg-root #azg-crop-canvas{width:100%;height:100%;display:block;touch-action:none}
+#azg-root .azg-crop-guide{pointer-events:none;position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+#azg-root .azg-crop-controls label{display:flex;flex-direction:column;gap:10px;color:#fff;font-size:1rem;font-weight:900}
+#azg-root .azg-crop-controls input{width:100%;accent-color:#10b981}#azg-root .azg-crop-controls p{font-size:.9rem;color:#aebed1;margin:6px 0}
+#azg-root .azg-crop-actions{display:flex;gap:12px;margin-top:18px}#azg-root .azg-crop-actions button{flex:1}
+#azg-root .azg-video-summary{display:flex;align-items:center;gap:16px;padding:20px;border:1px solid rgba(16,185,129,.2);background:rgba(16,185,129,.07);border-radius:18px}
+#azg-root .azg-video-summary-icon{width:56px;height:56px;display:grid;place-items:center;border-radius:17px;background:#087a55;color:#fff;font-size:1.4rem}
+#azg-root .azg-video-summary strong,#azg-root .azg-video-summary span{display:block}#azg-root .azg-video-summary strong{font-size:1.1rem;color:#fff}#azg-root .azg-video-summary span{font-size:.9rem;color:#b7c8d9;margin-top:5px}
+@keyframes azgPageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:520px){#azg-root .azg-progress-step{font-size:.75rem}#azg-root .azg-progress-step span{width:34px;height:34px}#azg-root .azg-progress-track{top:26px}#azg-root .azg-avatar-picker{align-items:flex-start;padding:14px;gap:13px}#azg-root .azg-avatar-live{width:82px;height:82px;flex-basis:82px}#azg-root .azg-avatar-picker-copy strong{font-size:1rem}#azg-root .azg-avatar-picker-copy span{font-size:.82rem}#azg-root .azg-page-actions-split .azg-btn{min-width:0;flex:1;padding-inline:10px}#azg-root .azg-crop-dialog{padding:17px}}
 </style>
     <!-- OneSignal Web Push -->
     <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -2277,10 +2314,12 @@ html[data-theme="dark"] .theme-icon-sun{display:none}html[data-theme="dark"] .th
                         <div class="azg-hero-chips"><span>إدارة المشاركين</span><span>تصميم قابل للتخصيص</span><span>سحب عشوائي</span><span>فيديو عمودي 9:16</span></div>
                     </div>
 
-                    <nav class="azg-workflow" aria-label="خطوات إعداد السحب">
-                        <a href="#azg-step-participants"><span>١</span><b>المشاركون</b></a>
-                        <a href="#azg-step-design"><span>٢</span><b>التصميم</b></a>
-                        <a href="#azg-step-draw"><span>٣</span><b>السحب والفيديو</b></a>
+                    <nav class="azg-workflow" aria-label="مراحل السحب">
+                        <div class="azg-progress-track"><i id="azg-progress-fill"></i></div>
+                        <div class="azg-progress-step active" data-page="0"><span>1</span><b>المشاركون</b></div>
+                        <div class="azg-progress-step" data-page="1"><span>2</span><b>التصميم</b></div>
+                        <div class="azg-progress-step" data-page="2"><span>3</span><b>السحب</b></div>
+                        <div class="azg-progress-step" data-page="3"><span>4</span><b>الفيديو</b></div>
                     </nav>
 
                     <section id="azg-step-participants" class="azg-panel" aria-labelledby="azg-entries-heading">
@@ -2299,6 +2338,7 @@ html[data-theme="dark"] .theme-icon-sun{display:none}html[data-theme="dark"] .th
                         </div>
                         <div id="azg-list-feedback" class="azg-feedback" role="status"></div>
                         <div id="azg-participant-preview" class="azg-list-preview" aria-label="معاينة المشاركين المؤهلين"><div class="azg-empty" style="width:100%">ستظهر هنا قائمة المشاركين بعد التحليل.</div></div>
+                        <div class="azg-page-actions"><button type="button" id="azg-to-design" class="azg-btn azg-btn-primary azg-next-page">التالي: تصميم السحب <span>←</span></button></div>
                     </section>
 
                     <section id="azg-step-design" class="azg-panel" aria-labelledby="azg-design-heading">
@@ -2319,7 +2359,7 @@ html[data-theme="dark"] .theme-icon-sun{display:none}html[data-theme="dark"] .th
                             <div><label class="azg-field-label" for="azg-handle">حساب المنظّم</label><input id="azg-handle" class="azg-input" maxlength="45" placeholder="@your_account" dir="ltr"></div>
                             <div><label class="azg-field-label" for="azg-duration">مدة الفيديو</label><select id="azg-duration" class="azg-input"><option value="10">10 ثوانٍ</option><option value="12">12 ثانية</option><option value="15" selected>15 ثانية</option><option value="20">20 ثانية</option><option value="30">30 ثانية</option></select></div>
                             <div><label class="azg-field-label" for="azg-spin-ratio">مدة عرض الأسماء قبل النتيجة</label><div class="azg-range-row"><input id="azg-spin-ratio" class="azg-range" type="range" min="45" max="85" step="5" value="70"><span id="azg-spin-ratio-value" class="azg-range-value">70٪</span></div></div>
-                            <div><label class="azg-field-label" for="azg-avatar-file">صورة الحساب (اختياري)</label><input id="azg-avatar-file" class="azg-file" type="file" accept="image/*"></div>
+                            <div class="azg-field-full"><label class="azg-field-label">صورة الحساب</label><div class="azg-avatar-picker"><div class="azg-avatar-live"><img id="azg-avatar-picker-preview" alt="معاينة صورة الحساب" hidden><span id="azg-avatar-picker-placeholder">+</span></div><div class="azg-avatar-picker-copy"><strong id="azg-avatar-file-name">أضف صورة حسابك</strong><span>اختر الجزء داخل إطار دائري مثل إنستغرام</span><button type="button" id="azg-choose-avatar" class="azg-btn azg-btn-soft">اختيار صورة</button><button type="button" id="azg-remove-avatar" class="azg-btn azg-btn-quiet" hidden>إزالة الصورة</button></div></div><input id="azg-avatar-file" class="azg-file" type="file" accept="image/*" hidden></div>
                             <div><label class="azg-field-label" for="azg-background-file">خلفية خاصة (اختياري)</label><input id="azg-background-file" class="azg-file" type="file" accept="image/*"></div>
                         </div>
                         <p class="azg-hint">يفضّل استخدام صورة عمودية واضحة. الصور والنصوص التي تضيفها تظهر في معاينة التصميم وفي الفيديو النهائي.</p>
@@ -2335,6 +2375,7 @@ html[data-theme="dark"] .theme-icon-sun{display:none}html[data-theme="dark"] .th
                                 <div id="azg-preview-footer" class="azg-preview-footer"></div>
                             </div>
                         </div>
+                        <div class="azg-page-actions azg-page-actions-split"><button type="button" class="azg-btn azg-btn-quiet" data-azg-back="0">رجوع</button><button type="button" id="azg-to-draw" class="azg-btn azg-btn-primary azg-next-page">التالي: السحب <span>←</span></button></div>
                     </section>
 
                     <section id="azg-step-draw" class="azg-panel" aria-labelledby="azg-draw-heading">
@@ -2354,17 +2395,30 @@ html[data-theme="dark"] .theme-icon-sun{display:none}html[data-theme="dark"] .th
                             </div>
                         </div>
                         <div id="azg-winner-history" class="azg-winner-history" aria-label="سجل الفائزين"></div>
-                        <div class="azg-divider"></div>
-                        <div class="azg-panel-head"><div><h2>إنشاء فيديو النتيجة</h2><p>فيديو عمودي 720×1280 مع حركة أسماء ثم كشف الفائز، وفق التصميم الذي اخترته.</p></div></div>
-                        <div class="azg-actions">
-                            <button id="azg-create-video" class="azg-btn azg-btn-primary" type="button" disabled>إنشاء فيديو السحب</button>
+                        <div class="azg-page-actions azg-page-actions-split"><button type="button" class="azg-btn azg-btn-quiet" data-azg-back="1">رجوع</button><button type="button" id="azg-to-video" class="azg-btn azg-btn-primary azg-next-page" disabled>التالي: إنشاء الفيديو <span>←</span></button></div>
+                    </section>
+
+                    <section id="azg-step-video" class="azg-panel" aria-labelledby="azg-video-heading">
+                        <div class="azg-panel-head"><div><h2 id="azg-video-heading">الفيديو النهائي</h2><p>أنشئ الفيديو بعد اعتماد الفائز، ثم عاينه واحفظه أو شاركه.</p></div><span class="azg-step-no">04</span></div>
+                        <div class="azg-video-summary"><div class="azg-video-summary-icon">▶</div><div><strong>جاهز لإنتاج فيديو السحب</strong><span>مقاس عمودي مناسب للريلز والستوري • 720 × 1280</span></div></div>
+                        <div class="azg-actions azg-video-actions">
+                            <button id="azg-create-video" class="azg-btn azg-btn-primary" type="button" disabled>إنشاء الفيديو</button>
                             <button id="azg-share-video" class="azg-btn azg-btn-soft" type="button" hidden>مشاركة الفيديو</button>
                             <a id="azg-download-video" class="azg-btn" href="#" download="giveaway-result.webm" hidden style="text-decoration:none;display:none;align-items:center">حفظ الفيديو</a>
                         </div>
-                        <div id="azg-video-status" class="azg-video-status" role="status">بعد ظهور الفائز، يمكنك إنشاء فيديو النتيجة وحفظه أو مشاركته من جهازك.</div>
+                        <div id="azg-video-status" class="azg-video-status" role="status">بعد إنشاء الفيديو ستظهر المعاينة هنا.</div>
                         <div id="azg-video-box" class="azg-video-box"><video id="azg-video" controls playsinline></video></div>
-                        <p class="azg-footnote">ملاحظة: قائمة المشاركين تعمل داخل جهازك ولا تُرسل إلى خادم. لا يوجد استيراد تلقائي لتعليقات إنستغرام في هذا الإصدار؛ الصق الأسماء بنفسك. توفر إنشاء ومشاركة الفيديو يعتمد على دعم المتصفح.</p>
+                        <div class="azg-page-actions azg-page-actions-split"><button type="button" class="azg-btn azg-btn-quiet" data-azg-back="2">رجوع للسحب</button><button type="button" id="azg-finish" class="azg-btn azg-btn-primary">إنهاء</button></div>
+                        <p class="azg-footnote">قائمة المشاركين تعمل داخل جهازك ولا تُرسل إلى خادم. لا يوجد استيراد تلقائي لتعليقات إنستغرام في هذا الإصدار؛ الصق الأسماء بنفسك. توفر إنشاء ومشاركة الفيديو يعتمد على دعم المتصفح.</p>
                     </section>
+                    <div id="azg-crop-modal" class="azg-crop-modal" aria-hidden="true">
+                        <div class="azg-crop-dialog" role="dialog" aria-modal="true" aria-labelledby="azg-crop-title">
+                            <div class="azg-crop-head"><div><h2 id="azg-crop-title">قص صورة الحساب</h2><p>حرّك الصورة وكبّرها حتى يظهر الجزء الذي تريده داخل الدائرة.</p></div><button type="button" id="azg-crop-close" aria-label="إغلاق">×</button></div>
+                            <div class="azg-crop-stage"><canvas id="azg-crop-canvas" width="320" height="320"></canvas><div class="azg-crop-guide"></div></div>
+                            <div class="azg-crop-controls"><label>تكبير الصورة <input id="azg-crop-zoom" type="range" min="1" max="3" step="0.01" value="1"></label><p>اسحب الصورة داخل الإطار لضبط الجزء الظاهر.</p></div>
+                            <div class="azg-crop-actions"><button type="button" id="azg-crop-cancel" class="azg-btn azg-btn-quiet">إلغاء</button><button type="button" id="azg-crop-save" class="azg-btn azg-btn-primary">اعتماد الصورة</button></div>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -3454,6 +3508,39 @@ SC.renderNames();
     royal:{base:'#11112b',accent:'#c4b5fd',deep:'#53318c',glow:'rgba(139,92,246,.34)'},
     sunset:{base:'#241827',accent:'#fdba74',deep:'#9a3f3e',glow:'rgba(249,115,22,.34)'}
   };
+  let currentPage=0,cropImage=null,cropScale=1,cropX=0,cropY=0,cropPointer=null;
+  const pageIds=['step-participants','step-design','step-draw','step-video'];
+  function showPage(index){
+    currentPage=Math.max(0,Math.min(3,index));
+    pageIds.forEach((id,i)=>{const panel=$ (id);panel.classList.toggle('azg-page-active',i===currentPage);});
+    root.querySelectorAll('.azg-progress-step').forEach((step,i)=>{step.classList.toggle('active',i===currentPage);step.classList.toggle('done',i<currentPage);});
+    const fill=root.querySelector('#azg-progress-fill');if(fill)fill.style.width=(currentPage/3*100)+'%';
+    root.querySelectorAll('.azg-workflow').forEach(nav=>nav.setAttribute('aria-label','المرحلة '+(currentPage+1)+' من 4'));
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  function goNext(index){
+    if(index===1&&!state.participants.length){setFeedback($('list-feedback'),'حلّل قائمة المشاركين أولًا قبل الانتقال.','bad');return;}
+    if(index===2&&!state.participants.length){showPage(0);setFeedback($('list-feedback'),'أضف المشاركين وحلّل القائمة أولًا.','bad');return;}
+    if(index===3&&!state.currentWinner){setFeedback($('draw-feedback'),'نفّذ السحب واختر الفائز أولًا.','bad');return;}
+    showPage(index);
+  }
+  function cropDraw(){
+    if(!cropImage)return;const canvas=$('crop-canvas'),ctx=canvas.getContext('2d'),size=canvas.width;
+    ctx.clearRect(0,0,size,size);ctx.fillStyle='#050b14';ctx.fillRect(0,0,size,size);
+    const base=Math.max(size/cropImage.naturalWidth,size/cropImage.naturalHeight),scale=base*cropScale;
+    const dw=cropImage.naturalWidth*scale,dh=cropImage.naturalHeight*scale;
+    const dx=(size-dw)/2+cropX,dy=(size-dh)/2+cropY;
+    ctx.save();ctx.beginPath();ctx.arc(size/2,size/2,size/2,0,Math.PI*2);ctx.clip();ctx.drawImage(cropImage,dx,dy,dw,dh);ctx.restore();
+  }
+  function openCrop(img){cropImage=img;cropScale=1;cropX=0;cropY=0;$('crop-zoom').value='1';cropDraw();$('crop-modal').classList.add('open');$('crop-modal').setAttribute('aria-hidden','false');}
+  function closeCrop(){ $('crop-modal').classList.remove('open');$('crop-modal').setAttribute('aria-hidden','true');cropImage=null;cropPointer=null; }
+  function saveCrop(){
+    if(!cropImage)return;const size=512,canvas=document.createElement('canvas');canvas.width=canvas.height=size;const ctx=canvas.getContext('2d');
+    const base=Math.max(size/cropImage.naturalWidth,size/cropImage.naturalHeight),scale=base*cropScale,dw=cropImage.naturalWidth*scale,dh=cropImage.naturalHeight*scale,dx=(size-dw)/2+cropX*(size/320),dy=(size-dh)/2+cropY*(size/320);
+    ctx.save();ctx.beginPath();ctx.arc(size/2,size/2,size/2,0,Math.PI*2);ctx.clip();ctx.drawImage(cropImage,dx,dy,dw,dh);ctx.restore();
+    canvas.toBlob(blob=>{if(!blob)return; if(state.avatarUrl)URL.revokeObjectURL(state.avatarUrl);const url=URL.createObjectURL(blob),img=new Image();img.onload=()=>{state.avatar=img;state.avatarUrl=url;$('avatar-preview').src=url;$('avatar-preview').hidden=false;$('avatar-placeholder').hidden=true;$('avatar-picker-preview').src=url;$('avatar-picker-preview').hidden=false;$('avatar-picker-placeholder').hidden=true;$('avatar-file-name').textContent='تم اعتماد صورة الحساب';$('remove-avatar').hidden=false;updatePreview();if(state.recordedBlob&&!state.recording){resetVideo();$('video-status').textContent='تم تعديل صورة الحساب. أنشئ الفيديو مجددًا ليطابق التعديل.';}};img.src=url;},'image/png');closeCrop();
+  }
+
   const normalize=value=>String(value||'').trim().replace(/^@+/,'').trim().toLocaleLowerCase();
   const displayName=value=>String(value||'').trim().replace(/^@+/,'').trim();
   const setFeedback=(el,message,type)=>{el.textContent=message;el.className='azg-feedback show'+(type?' '+type:'');};
@@ -3466,6 +3553,7 @@ SC.renderNames();
     $('draw').disabled=!canDraw;
     $('reset-draw').disabled=state.winners.length===0;
     $('create-video').disabled=!state.currentWinner || state.recording;
+    $('to-video').disabled=!state.currentWinner || state.recording;
     $('next-winner').hidden=!(state.currentWinner && state.winners.length<state.participants.length);
   }
   function analyze(){
@@ -3563,13 +3651,12 @@ SC.renderNames();
   function loadImageFile(file,kind){
     if(!file)return;
     if(!file.type||!file.type.startsWith('image/')){setFeedback($('video-status'),'الملف المختار ليس صورة صالحة.','bad');return;}
-    const oldKey=kind==='avatar'?'avatarUrl':'backgroundUrl';
-    if(state[oldKey])URL.revokeObjectURL(state[oldKey]);
     const url=URL.createObjectURL(file),img=new Image();
     img.onload=()=>{
-      state[kind]=img;state[oldKey]=url;
-      if(kind==='avatar'){$('avatar-preview').src=url;$('avatar-preview').hidden=false;$('avatar-placeholder').hidden=true;}
-      updatePreview();if(state.recordedBlob&&!state.recording){resetVideo();$('video-status').textContent='تم تعديل الصور بعد إنشاء الفيديو. أنشئ فيديو جديدًا ليطابق التعديلات.';}
+      if(kind==='avatar'){openCrop(img);return;}
+      if(state.backgroundUrl)URL.revokeObjectURL(state.backgroundUrl);
+      state.background=img;state.backgroundUrl=url;updatePreview();
+      if(state.recordedBlob&&!state.recording){resetVideo();$('video-status').textContent='تم تعديل الخلفية بعد إنشاء الفيديو. أنشئ فيديو جديدًا ليطابق التعديلات.';}
     };
     img.onerror=()=>{URL.revokeObjectURL(url);setFeedback($('video-status'),'تعذر قراءة الصورة. جرّب ملف صورة آخر.','bad');};
     img.src=url;
@@ -3662,6 +3749,12 @@ SC.renderNames();
     }else{$('video-status').textContent='المشاركة المباشرة للملفات غير مدعومة هنا. احفظ الفيديو أولًا ثم أرسله من تطبيق الصور أو الملفات.';}
   }
   function bind(){
+    showPage(0);
+    $('to-design').addEventListener('click',()=>goNext(1));
+    $('to-draw').addEventListener('click',()=>goNext(2));
+    $('to-video').addEventListener('click',()=>goNext(3));
+    $('finish').addEventListener('click',()=>showPage(0));
+    root.querySelectorAll('[data-azg-back]').forEach(button=>button.addEventListener('click',()=>showPage(Number(button.dataset.azgBack))));
     $('parse').addEventListener('click',analyze);
     $('participants').addEventListener('input',()=>{state.participants=[];state.duplicates=[];state.winners=[];state.currentWinner=null;stopTimers();clearDrawArtifacts();resetVideo();updateCounts();setFeedback($('list-feedback'),'تغيّرت القائمة. اضغط تحليل المشاركين لاعتماد القائمة الجديدة.','bad');});
     $('clear-list').addEventListener('click',()=>{$('participants').value='';analyze();});
@@ -3678,7 +3771,15 @@ SC.renderNames();
     document.querySelectorAll('#azg-root .azg-theme').forEach(button=>button.addEventListener('click',()=>{
       document.querySelectorAll('#azg-root .azg-theme').forEach(item=>item.classList.remove('active'));button.classList.add('active');state.skin=button.dataset.skin;designChanged();
     }));
-    $('avatar-file').addEventListener('change',event=>loadImageFile(event.target.files&&event.target.files[0],'avatar'));
+    $('avatar-file').addEventListener('change',event=>{loadImageFile(event.target.files&&event.target.files[0],'avatar');event.target.value='';});
+    $('choose-avatar').addEventListener('click',()=>$('avatar-file').click());
+    $('remove-avatar').addEventListener('click',()=>{state.avatar=null;if(state.avatarUrl)URL.revokeObjectURL(state.avatarUrl);state.avatarUrl=null;$('avatar-preview').hidden=true;$('avatar-placeholder').hidden=false;$('avatar-picker-preview').hidden=true;$('avatar-picker-placeholder').hidden=false;$('remove-avatar').hidden=true;$('avatar-file-name').textContent='أضف صورة حسابك';updatePreview();if(state.recordedBlob&&!state.recording)resetVideo();});
+    $('crop-zoom').addEventListener('input',()=>{cropScale=Number($('crop-zoom').value);cropDraw();});
+    $('crop-save').addEventListener('click',saveCrop);$('crop-cancel').addEventListener('click',closeCrop);$('crop-close').addEventListener('click',closeCrop);
+    const cropCanvas=$('crop-canvas');
+    cropCanvas.addEventListener('pointerdown',event=>{cropPointer={x:event.clientX,y:event.clientY,ox:cropX,oy:cropY};cropCanvas.setPointerCapture(event.pointerId);});
+    cropCanvas.addEventListener('pointermove',event=>{if(!cropPointer)return;const rect=cropCanvas.getBoundingClientRect();cropX=cropPointer.ox+(event.clientX-cropPointer.x)*320/rect.width;cropY=cropPointer.oy+(event.clientY-cropPointer.y)*320/rect.height;cropDraw();});
+    ['pointerup','pointercancel','lostpointercapture'].forEach(name=>cropCanvas.addEventListener(name,()=>cropPointer=null));
     $('background-file').addEventListener('change',event=>loadImageFile(event.target.files&&event.target.files[0],'background'));
     window.addEventListener('beforeunload',()=>{stopTimers();if(state.recordedUrl)URL.revokeObjectURL(state.recordedUrl);if(state.avatarUrl)URL.revokeObjectURL(state.avatarUrl);if(state.backgroundUrl)URL.revokeObjectURL(state.backgroundUrl);});
   }
